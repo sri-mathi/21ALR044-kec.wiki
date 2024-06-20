@@ -17,8 +17,23 @@
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/6e8bb1ce-6a50-4b70-8930-953dde7d3289)
 
+* To add a file to the staging area, use the command:
+  git add <file name>
+
+* Before making your first commit, it's important to configure your Git user details with the following commands:
+1. Set your username:
+   git config --global user.name "<username>"
+
+2. Set your email address:
+   git config --global user.email "<useremail>"
+
+* These settings ensure that your commits are attributed to you. Once configured, you can commit your changes with a descriptive message:
+  git commit -m "detail"
+
+* This sequence prepares your file for tracking, sets your identity for commits, and records your changes with a meaningful message.
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/574ec31a-be1c-470b-8aff-40f847eb9add)
+
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/d6f37eb8-c17c-4e8c-b3b1-abd9229ec444)
 
