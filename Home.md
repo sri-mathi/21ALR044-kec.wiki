@@ -34,8 +34,20 @@
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/574ec31a-be1c-470b-8aff-40f847eb9add)
 
+* **git branch **by itself lists all branches.
+
+* **git branch -M main** renames the current branch to main, forcing the rename if necessary. This is commonly used to change the default branch name from master to main, aligning with newer conventions in Git.
+
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/d6f37eb8-c17c-4e8c-b3b1-abd9229ec444)
+
+1. Add the Remote Repository:
+   git remote add origin https://github.com/sri-mathi/21ALR044-kec.git
+   This adds a remote repository named origin with the specified URL.
+
+2. Push and Set Upstream Tracking:
+   git push -u origin main
+   This pushes your local main branch to the remote main branch on the origin repository and sets the upstream tracking for easy future pushes and pulls.
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/e0bb608d-b5da-4774-a210-d1f656a0903e)
 
