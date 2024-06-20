@@ -7,3 +7,9 @@
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/b567e3f6-ea98-47bd-bb36-c613cae382bd)
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/574ec31a-be1c-470b-8aff-40f847eb9add)
+
+![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/d6f37eb8-c17c-4e8c-b3b1-abd9229ec444)
+
+![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/e0bb608d-b5da-4774-a210-d1f656a0903e)
+
+![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/7e625e85-4f3d-45ba-a8a1-d279b8a7cde9)
