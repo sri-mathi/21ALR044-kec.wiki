@@ -50,3 +50,6 @@ git status: Shows the current state of the working directory and staging area, i
 To enable a branch protection rule in GitHub, navigate to Settings -> Branches, then in the Branch name pattern field, type "main". Finally, enable the option to Require a pull request before merging.
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/1e9aab40-1d45-45b4-851e-64159eb1dcc1)
+
+![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/740a658f-4412-47e7-b457-c25796175d02)
+
