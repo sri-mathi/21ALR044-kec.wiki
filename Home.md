@@ -1,3 +1,7 @@
+# Git/Github
+
+Initially check for the git version in our by running the following command in the command prompt.
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/f30831d7-24e3-48bd-8336-e4cfee606fc3)
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/d0c9f8ee-91ac-4c09-ae21-ac90bf217030)
