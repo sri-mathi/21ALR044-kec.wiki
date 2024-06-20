@@ -19,7 +19,8 @@ Initially check for the git version in our by running the following command in t
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/7e625e85-4f3d-45ba-a8a1-d279b8a7cde9)
 
-*git log*: Displays the commit history of the current branch, showing commit hashes, authors, dates, and messages.
-*git status*: Shows the current state of the working directory and staging area, indicating changes that are staged, unstaged, and untracked.
+git log: Displays the commit history of the current branch, showing commit hashes, authors, dates, and messages.
+
+git status: Shows the current state of the working directory and staging area, indicating changes that are staged, unstaged, and untracked.
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/3b0e2bda-de7c-44be-952f-c54020aacb33)
