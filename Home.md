@@ -6,6 +6,7 @@ Initially check for the git version in our by running the following command in t
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/d0c9f8ee-91ac-4c09-ae21-ac90bf217030)
 
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/6e8bb1ce-6a50-4b70-8930-953dde7d3289)
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/b567e3f6-ea98-47bd-bb36-c613cae382bd)
@@ -17,3 +18,8 @@ Initially check for the git version in our by running the following command in t
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/e0bb608d-b5da-4774-a210-d1f656a0903e)
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/7e625e85-4f3d-45ba-a8a1-d279b8a7cde9)
+
+*git log*: Displays the commit history of the current branch, showing commit hashes, authors, dates, and messages.
+*git status*: Shows the current state of the working directory and staging area, indicating changes that are staged, unstaged, and untracked.
+
+![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/3b0e2bda-de7c-44be-952f-c54020aacb33)
