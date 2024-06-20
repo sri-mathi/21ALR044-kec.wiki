@@ -81,16 +81,33 @@
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/741b6847-2164-4f03-afea-95bd10a20a8b)
 
+* Now select any one of the newly created and compare that with the base main branch. Then select the option "view pull request" to make the request.
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/510f55ae-9095-41b7-8769-86235583ca59)
+
+* As we enabled the branch protection rule in GitHub, so direct pull request to the main branch is blocked. You need someone on your team to verify and approve your request.
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/83d295b4-4458-4e12-94fe-d1a629350461)
 
+* To add persons to your team, first go to the settings, then to the collaborators. Now you can add anyone with the help of the gitHub user name.
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/8c37b16f-c738-49e0-a404-19cb0b05b178)
 
+* After they will accept your invitation and view your pull requests.
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/b11d19a3-daa6-4a31-ba6e-e93f9043bcf6)
+
+* They will then verify your changes and approve the request to change the contents in the main branch.
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/f5c7d99d-e00f-4ddb-80ba-ac3d09ef68e9)
+
+* Once they approve, you will then be able to merge the pull request. Now the changes will be updated.
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/290ed55b-dab7-4377-9fab-b1ed828a7c8a)
+
+* Finally you can see the updated changes in your text document located in the main branch. Here the new row named number was added additionally after the pull request.
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/33359b85-50bb-44f9-af2c-e9e60a682765)
 
-
+* Above are the some of the basic git commands and methods to create a pull request.
 
