@@ -6,11 +6,9 @@ Initially check for the git version in your system by running the following comm
 
 * Create a folder named git-demo-kec
 * open the new terminal inside the folder
-* run git init in the terminal
-
-**git init**: Initializes a new, empty Git repository in the current directory, creating a `.git` subdirectory with all the necessary metadata.
-
-Folder .git may hidden. To view hidden items, navigate to **Views** -> **Show** -> **Hidden items**, and the `.git` folder will become visible.
+* run "git init" command in the terminal
+* **git init**: Initializes a new, empty Git repository in the current directory, creating a `.git` subdirectory with all the necessary metadata.
+* Folder .git may hidden. To view hidden items, navigate to **Views** -> **Show** -> **Hidden items**, and the `.git` folder will become visible.
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/d0c9f8ee-91ac-4c09-ae21-ac90bf217030)
 
