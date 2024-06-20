@@ -53,3 +53,8 @@ To enable a branch protection rule in GitHub, navigate to Settings -> Branches, 
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/740a658f-4412-47e7-b457-c25796175d02)
 
+![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/67aa1cef-434d-46ae-8fc9-509ea2e42d8d)
+
+![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/2a05a7c8-5d1c-403f-aec8-b8eac4bab081)
+
+
