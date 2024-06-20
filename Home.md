@@ -55,9 +55,9 @@
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/7e625e85-4f3d-45ba-a8a1-d279b8a7cde9)
 
-* **git log: **Displays the commit history of the current branch, showing commit hashes, authors, dates, and messages.
+* **git log:** Displays the commit history of the current branch, showing commit hashes, authors, dates, and messages.
 
-* **git status: **Shows the current state of the working directory and staging area, indicating changes that are staged, unstaged, and untracked.
+* **git status:** Shows the current state of the working directory and staging area, indicating changes that are staged, unstaged, and untracked.
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/3b0e2bda-de7c-44be-952f-c54020aacb33)
 
@@ -65,11 +65,11 @@
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/1e9aab40-1d45-45b4-851e-64159eb1dcc1)
 
-* _git checkout -b dept-branch _ creates a new branch named dept-branch and switches to it. It helps in isolating your changes and organizing your work more efficiently. Then modify your text file, repeat the process of add, commit, and push to the respective git repository.
+* git checkout -b dept-branch creates a new branch named dept-branch and switches to it. It helps in isolating your changes and organizing your work more efficiently. Then modify your text file, repeat the process of add, commit, and push to the respective git repository.
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/740a658f-4412-47e7-b457-c25796175d02)
 
-* _git checkout -b dept2-branch _ creates another branch named dept2-branch and switches to it. It helps in isolating your changes and organizing your work more efficiently. Then modify your text file, repeat the process of add, commit, and push to the respective git repository.
+* git checkout -b dept2-branch creates another branch named dept2-branch and switches to it. It helps in isolating your changes and organizing your work more efficiently. Then modify your text file, repeat the process of add, commit, and push to the respective git repository.
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/67aa1cef-434d-46ae-8fc9-509ea2e42d8d)
 
