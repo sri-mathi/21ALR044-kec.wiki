@@ -4,6 +4,10 @@ Initially check for the git version in our by running the following command in t
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/f30831d7-24e3-48bd-8336-e4cfee606fc3)
 
+**git init**: Initializes a new, empty Git repository in the current directory, creating a `.git` subdirectory with all the necessary metadata.
+
+Folder .git may hidden. To view hidden items, navigate to **Views** -> **Show** -> **Hidden items**, and the `.git` folder will become visible.
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/d0c9f8ee-91ac-4c09-ae21-ac90bf217030)
 
 
@@ -23,3 +27,7 @@ git log: Displays the commit history of the current branch, showing commit hashe
 git status: Shows the current state of the working directory and staging area, indicating changes that are staged, unstaged, and untracked.
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/3b0e2bda-de7c-44be-952f-c54020aacb33)
+
+To enable a branch protection rule in GitHub, navigate to Settings -> Branches, then in the Branch name pattern field, type "main". Finally, enable the option to Require a pull request before merging.
+
+![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/1e9aab40-1d45-45b4-851e-64159eb1dcc1)
