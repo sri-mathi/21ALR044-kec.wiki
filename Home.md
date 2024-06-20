@@ -1,4 +1,4 @@
-# Git/Github
+# Git/Github - PULL REQUEST
 
 * Initially check for the git version in your system by running the following command in the command prompt.
 
@@ -109,5 +109,63 @@
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/33359b85-50bb-44f9-af2c-e9e60a682765)
 
-* Above are the some of the basic git commands and methods to create a pull request.
+* Above are some of the basic git commands and methods to create a pull request.
+
+# Github Actions pipeline
+
+* GitHub Actions is a powerful tool for automating software workflows directly from your GitHub repository. It allows you to create Continuous Integration (CI) and Continuous Deployment (CD) pipelines, among other workflows, using a YAML-based configuration file
+
+**Task**
+
+* Create a sample GitHub Actions CI pipeline that should contain the following stages:
+
+   - Pipeline should be triggered while pushing the code to the "main" branch
+
+		- stages:
+
+			- Creating a file with the roll number as the name
+
+			- Printing the current working directory
+
+			- Listing all files and directories with detailed information
+
+			- Displaying the current date and time
+
+
+* Open your repository and select the option "Actions"
+
+![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/14f1d0d9-39f7-429b-b4a7-157f28ffdfe4)
+
+* Now click "New Workflow" located in the top right corner of your screen
+
+![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/3f2f30f8-9d80-40fd-9833-89e7efb61764)
+
+* In the simple workflow suggested for this repository, click the configure option
+
+![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/e6e774bd-0b84-4ded-a353-b64e341d816d)
+
+* Once you click the configure, you will redirected to the page containing ".yml" file.
+Change the content according to the given task and commit the changes.
+
+![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/aae23ac3-2115-4aea-980c-f48fb9461005)
+
+* Commit the change by creating a pull request.
+
+![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/ad65586b-8206-445c-ac61-f0634da1a4c7)
+
+* After the approval from your team member, go to Actions and you will see the .yml file is ready to execute.
+
+![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/8414b9be-be83-4595-b4bc-9730ed47d9b9)
+
+* Click the file and select the build option
+
+![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/390335d8-76f4-4fe4-b5d2-2da589a8d62f)
+
+* After running, you will see the result of the GitHub pipeline
+
+![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/6e95d42c-d364-465b-83c6-066c651c5fb8)
+
+
+
+
 
