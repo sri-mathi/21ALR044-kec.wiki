@@ -41,37 +41,52 @@
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/d6f37eb8-c17c-4e8c-b3b1-abd9229ec444)
 
-1. Add the Remote Repository:
-   git remote add origin https://github.com/sri-mathi/21ALR044-kec.git
+* **Add the Remote Repository:**
+   git remote add origin https://github.com/sri-mathi/21ALR044-kec.git.
    This adds a remote repository named origin with the specified URL.
 
-2. Push and Set Upstream Tracking:
-   git push -u origin main
+* **Push and Set Upstream Tracking:**
+   git push -u origin main.
    This pushes your local main branch to the remote main branch on the origin repository and sets the upstream tracking for easy future pushes and pulls.
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/e0bb608d-b5da-4774-a210-d1f656a0903e)
 
+* Now you can find your text file in your respective directory. 
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/7e625e85-4f3d-45ba-a8a1-d279b8a7cde9)
 
-git log: Displays the commit history of the current branch, showing commit hashes, authors, dates, and messages.
+* **git log: **Displays the commit history of the current branch, showing commit hashes, authors, dates, and messages.
 
-git status: Shows the current state of the working directory and staging area, indicating changes that are staged, unstaged, and untracked.
+* **git status: **Shows the current state of the working directory and staging area, indicating changes that are staged, unstaged, and untracked.
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/3b0e2bda-de7c-44be-952f-c54020aacb33)
 
-To enable a branch protection rule in GitHub, navigate to Settings -> Branches, then in the Branch name pattern field, type "main". Finally, enable the option to Require a pull request before merging.
+* To enable a branch protection rule in GitHub, navigate to Settings -> Branches, then in the Branch name pattern field, type "main". Finally, enable the option to "Require a pull request before merging".
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/1e9aab40-1d45-45b4-851e-64159eb1dcc1)
 
+* _git checkout -b dept-branch _ creates a new branch named dept-branch and switches to it. It helps in isolating your changes and organizing your work more efficiently. Then modify your text file, repeat the process of add, commit, and push to the respective git repository.
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/740a658f-4412-47e7-b457-c25796175d02)
+
+* _git checkout -b dept2-branch _ creates another branch named dept2-branch and switches to it. It helps in isolating your changes and organizing your work more efficiently. Then modify your text file, repeat the process of add, commit, and push to the respective git repository.
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/67aa1cef-434d-46ae-8fc9-509ea2e42d8d)
 
+* Open the pull request option in your corresponding repository.
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/2a05a7c8-5d1c-403f-aec8-b8eac4bab081)
+
+* Select the option "New pull request" 
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/741b6847-2164-4f03-afea-95bd10a20a8b)
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/510f55ae-9095-41b7-8769-86235583ca59)
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/83d295b4-4458-4e12-94fe-d1a629350461)
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/8c37b16f-c738-49e0-a404-19cb0b05b178)
+
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/b11d19a3-daa6-4a31-ba6e-e93f9043bcf6)
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/f5c7d99d-e00f-4ddb-80ba-ac3d09ef68e9)
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/290ed55b-dab7-4377-9fab-b1ed828a7c8a)
