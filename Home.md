@@ -9,7 +9,6 @@ Initially check for the git version in our by running the following command in t
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/6e8bb1ce-6a50-4b70-8930-953dde7d3289)
 
-![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/b567e3f6-ea98-47bd-bb36-c613cae382bd)
 
 ![image](https://github.com/sri-mathi/21ALR044-kec/assets/93507215/574ec31a-be1c-470b-8aff-40f847eb9add)
 
